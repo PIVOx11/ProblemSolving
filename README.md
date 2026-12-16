@@ -75,6 +75,7 @@
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/PIVOx11/ProblemSolving/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/PIVOx11/ProblemSolving/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/PIVOx11/ProblemSolving/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PIVOx11/ProblemSolving/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PIVOx11/ProblemSolving/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
@@ -176,6 +177,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/PIVOx11/ProblemSolving/tree/master/2390-removing-stars-from-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/PIVOx11/ProblemSolving/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/PIVOx11/ProblemSolving/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PIVOx11/ProblemSolving/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sorting
 |  |
 | ------- |
@@ -194,6 +196,7 @@
 | [0735-asteroid-collision](https://github.com/PIVOx11/ProblemSolving/tree/master/0735-asteroid-collision) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/PIVOx11/ProblemSolving/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2390-removing-stars-from-a-string](https://github.com/PIVOx11/ProblemSolving/tree/master/2390-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PIVOx11/ProblemSolving/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Counting
 |  |
 | ------- |
