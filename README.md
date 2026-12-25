@@ -36,6 +36,7 @@
 | [0066-plus-one](https://github.com/PIVOx11/ProblemSolving/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/PIVOx11/ProblemSolving/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/PIVOx11/ProblemSolving/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/PIVOx11/ProblemSolving/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/PIVOx11/ProblemSolving/tree/master/0412-fizz-buzz) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PIVOx11/ProblemSolving/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0877-stone-game](https://github.com/PIVOx11/ProblemSolving/tree/master/0877-stone-game) |
@@ -307,4 +308,8 @@
 |  |
 | ------- |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/PIVOx11/ProblemSolving/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/PIVOx11/ProblemSolving/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
