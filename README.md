@@ -92,6 +92,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/PIVOx11/ProblemSolving/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/PIVOx11/ProblemSolving/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/PIVOx11/ProblemSolving/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/PIVOx11/ProblemSolving/tree/master/0035-search-insert-position) |
@@ -150,6 +151,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/PIVOx11/ProblemSolving/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/PIVOx11/ProblemSolving/tree/master/0141-linked-list-cycle) |
 | [0205-isomorphic-strings](https://github.com/PIVOx11/ProblemSolving/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/PIVOx11/ProblemSolving/tree/master/0229-majority-element-ii) |
